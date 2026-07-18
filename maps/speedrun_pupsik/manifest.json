@@ -1,7 +1,36 @@
 {
   "map": "speedrun_pupsik",
-  "updatedAt": "2026-06-19T05:55:41.452670Z",
+  "updatedAt": "2026-07-18T18:00:21.021Z",
   "runs": [
+    {
+      "uid": "HO5ZY4P66",
+      "rid": 71767,
+      "hash": "84bfe00f3b07da36c4005490ad6c4a2633b36e72d92318d7b42625744b3edfa6",
+      "t": 6040,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-07-18T14:50:05.000Z",
+      "zip": "00006040_STEAM_0_1_87291981_20260718-145005.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_pupsik-20260718-#HO5ZY4P66.dem",
+          "off": 69,
+          "size": 162837
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_pupsik-20260718-#HO5ZY4P66.analysis.json",
+          "off": 162985,
+          "size": 731455
+        },
+        {
+          "type": "replay",
+          "name": "71767.replay.xz",
+          "off": 894485,
+          "size": 77680
+        }
+      ]
+    },
     {
       "uid": "HZVN47N6W",
       "rid": 61759,

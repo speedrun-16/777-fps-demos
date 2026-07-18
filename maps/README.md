@@ -7,8 +7,8 @@ Map-level archive directory for the 777 FPS category.
 | Metric | Value |
 | :-- | --: |
 | Maps | 15 |
-| Archived PBs | 22 |
-| Latest Update | 2026-06-19 |
+| Archived PBs | 23 |
+| Latest Update | 2026-07-18 |
 
 ## Structure
 
