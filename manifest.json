@@ -1,7 +1,7 @@
 {
   "category": 7,
   "categoryName": "777 FPS",
-  "updatedAt": "2026-07-18T18:00:21.021Z",
+  "updatedAt": "2026-11-16T18:00:11.188Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -80,6 +80,12 @@
       "best": 9670,
       "at": "2026-05-10T15:26:00Z",
       "manifest": "maps/speedrun_easy_v1/manifest.json"
+    },
+    "speedrun_df_kool_mini7": {
+      "n": 1,
+      "best": 18917,
+      "at": "2026-11-16T16:57:19.000Z",
+      "manifest": "maps/speedrun_df_kool_mini7/manifest.json"
     },
     "speedrun_chemical": {
       "n": 2,

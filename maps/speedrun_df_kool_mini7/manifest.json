@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_df_kool_mini7",
+  "updatedAt": "2026-11-16T18:00:11.188Z",
+  "runs": [
+    {
+      "uid": "LU971MKXT",
+      "rid": 98317,
+      "hash": "229f75e171317faf9661f434070ba431d86692fff866c4299fa129574f5ffaad",
+      "t": 18917,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-11-16T16:57:19.000Z",
+      "zip": "00018917_STEAM_0_1_87291981_20261116-165719.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_df_kool_mini7-20261116-#LU971MKXT.dem",
+          "off": 76,
+          "size": 354457
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_df_kool_mini7-20261116-#LU971MKXT.analysis.json",
+          "off": 354619,
+          "size": 1447157
+        },
+        {
+          "type": "replay",
+          "name": "98317.replay.xz",
+          "off": 1801821,
+          "size": 195064
+        }
+      ]
+    }
+  ]
+}
