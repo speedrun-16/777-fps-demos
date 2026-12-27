@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_vantara2",
+  "updatedAt": "2026-12-27T12:00:00.254Z",
+  "runs": [
+    {
+      "uid": "EV4A2FHCC",
+      "rid": 102277,
+      "hash": "624f632a9176061d95bc61985d403054f0030cc40774d32a9ae655827bdccddb",
+      "t": 32181,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-27T11:56:17.000Z",
+      "zip": "00032181_STEAM_0_1_87291981_20261227-115617.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_vantara2-20261227-#EV4A2FHCC.dem",
+          "off": 71,
+          "size": 468246
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_vantara2-20261227-#EV4A2FHCC.analysis.json",
+          "off": 468398,
+          "size": 43663
+        },
+        {
+          "type": "replay",
+          "name": "102277.replay.xz",
+          "off": 512107,
+          "size": 263512
+        }
+      ]
+    }
+  ]
+}

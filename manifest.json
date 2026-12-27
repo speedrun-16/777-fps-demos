@@ -1,7 +1,7 @@
 {
   "category": 7,
   "categoryName": "777 FPS",
-  "updatedAt": "2026-11-16T18:00:11.188Z",
+  "updatedAt": "2026-12-27T12:00:00.254Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -26,6 +26,12 @@
       "best": 23708,
       "at": "2026-05-10T10:58:50Z",
       "manifest": "maps/speedrun_evidenz/manifest.json"
+    },
+    "speedrun_vantara2": {
+      "n": 1,
+      "best": 32181,
+      "at": "2026-12-27T11:56:17.000Z",
+      "manifest": "maps/speedrun_vantara2/manifest.json"
     },
     "speedrun_pool_simple": {
       "n": 1,
