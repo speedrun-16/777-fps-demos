@@ -6,9 +6,9 @@ Personal best demo archive for the 777 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 17 |
-| Archived PBs | 25 |
-| Latest Update | 2026-12-27 |
+| Maps | 18 |
+| Archived PBs | 26 |
+| Latest Update | 2026-12-31 |
 
 ## Structure
 
